@@ -1,5 +1,11 @@
 
 ==================================================
+[2027-01-02 04:25:40 UTC] New Check-in Session
+==================================================
+Request at: 02/01/2027 04:25:39
+	Response: {"retcode":0,"message":"OK","data":{"code":"ok","first_bind":false,"gt_result":{"risk_code":0,"gt":"","challenge":"","success":0,"is_risk":false,"gt_version":"","v4_info":null}}}
+
+==================================================
 [2027-01-01 04:54:24 UTC] New Check-in Session
 ==================================================
 Request at: 01/01/2027 04:54:23
